@@ -1,0 +1,27 @@
+{
+  "name": "framer-to-next",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deep-fetch a published Framer site and convert it into a Next.js project.",
+  "type": "module",
+  "bin": {
+    "framer-to-next": "./bin/framer-to-next.mjs"
+  },
+  "scripts": {
+    "convert": "tsx src/cli.ts convert",
+    "inspect": "tsx src/cli.ts inspect",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "puppeteer-core": "^26.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}

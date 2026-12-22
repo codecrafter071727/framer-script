@@ -1,0 +1,44 @@
+export type PageRecord = {
+  path: string;
+  title: string;
+  description: string;
+  lang: string;
+  dir: string;
+  htmlAttrs: Record<string, string>;
+  bodyAttrs: Record<string, string>;
+  canonical: string;
+  openGraph: Record<string, string>;
+  twitter: Record<string, string>;
+  icons: { rel: string; href: string; media?: string }[];
+  styles: { attrs: Record<string, string>; css: string }[];
+  mainAttrs: Record<string, string>;
+  mainHtml: string;
+  hasBadge: boolean;
+  appear: string;
+  breakpoints: string;
+  handover: string;
+  bootScripts: { attrs: Record<string, string>; code: string }[];
+  customHead: string;
+  customBodyStart: string;
+  customBodyEnd: string;
+  routeId: string;
+};
+
+export type SiteCapture = {
+  sourceUrl: string;
+  origin: string;
+  siteId: string;
+  scriptMain: string;
+  searchIndex: string;
+  moduleBase: string;
+  pages: PageRecord[];
+  routes: string[];
+  pageTransitions: unknown;
+  fonts: string[];
+  tokens: Record<string, string>;
+  textStyles: { className: string; css: string }[];
+  animations: Record<string, unknown>;
+  assets: { url: string; file: string; bytes: number }[];
+  modules: string[];
+  warnings: string[];
+};
